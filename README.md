@@ -38,3 +38,12 @@ python run_experiments.py
 Parametreler 1–20 numaralı sentetik görüntülerde ayarlandı; sonuçlar ayrı tohumlu 30 test
 görüntüsünde (100–129) ölçüldü. Çıktılar: `results/sonuclar.json`, `results/ornek_*.png`,
 `results/sicak_piksel_*.png`.
+
+## Veri kaynakları ve lisanslar
+
+- **StreaksYoloDataset** – O. Parisot, *StreaksYoloDataset: labeled raw astronomical images for
+  streaks detection*, Zenodo, DOI [10.5281/zenodo.14047944](https://doi.org/10.5281/zenodo.14047944),
+  lisans: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  `results/gercek_veri_test.png` bu veri setindeki görüntülerden (test kümesi 603, 717, 777, 818
+  ve izsiz 7, 747) türetilmiştir. Ham görüntüler depoya eklenmemiştir; veri setini yukarıdaki
+  DOI'den indirip `python gercek_veri_testi.py <klasor>` ile denemeyi yeniden üretebilirsiniz.

@@ -1,0 +1,74 @@
+{
+  "sentetik": {
+    "603.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 0,
+      "kutu_disi_px": 0,
+      "bulundu": false
+    },
+    "717.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 0,
+      "kutu_disi_px": 0,
+      "bulundu": false
+    },
+    "777.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 0,
+      "kutu_disi_px": 0,
+      "bulundu": false
+    },
+    "818.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 0,
+      "kutu_disi_px": 0,
+      "bulundu": false
+    },
+    "izsiz\\7.jpeg": {
+      "iz": 0,
+      "maske_px": 0,
+      "yanlis_alarm": false
+    },
+    "izsiz\\747.jpeg": {
+      "iz": 0,
+      "maske_px": 0,
+      "yanlis_alarm": false
+    }
+  },
+  "gercek": {
+    "603.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 1032,
+      "kutu_disi_px": 0,
+      "bulundu": true
+    },
+    "717.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 0,
+      "kutu_disi_px": 0,
+      "bulundu": false
+    },
+    "777.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 1482,
+      "kutu_disi_px": 130,
+      "bulundu": true
+    },
+    "818.jpeg": {
+      "iz": 1,
+      "kutu_ici_px": 4997,
+      "kutu_disi_px": 71,
+      "bulundu": true
+    },
+    "izsiz\\7.jpeg": {
+      "iz": 0,
+      "maske_px": 0,
+      "yanlis_alarm": false
+    },
+    "izsiz\\747.jpeg": {
+      "iz": 0,
+      "maske_px": 0,
+      "yanlis_alarm": false
+    }
+  }
+}
