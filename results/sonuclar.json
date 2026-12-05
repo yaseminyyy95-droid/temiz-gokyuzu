@@ -1,0 +1,77 @@
+{
+  "n_images": 30,
+  "H1": {
+    "hot_rec": 0.996597460487385,
+    "hot_prec": 0.9284702367490815,
+    "psnr_raw": 38.53473485310872,
+    "psnr_mean": 43.91495653788249,
+    "psnr_gauss": 43.7664134979248,
+    "psnr_median": 44.85333646138509,
+    "psnr_selective": 40.48065401713053,
+    "star_mean": 31.730181566874187,
+    "star_gauss": 30.287252108256023,
+    "star_median": 31.001475524902343,
+    "star_selective": 39.34631195068359,
+    "bg_rmse_gauss": 0.0030705213895998893,
+    "bg_rmse_block": 0.0021997747981610397,
+    "cc_raw": 0.04213029108941555,
+    "cc_gauss": 0.006736803178985913,
+    "cc_block": 0.007329576338330905,
+    "psnr_h1_in": 30.60755418141683,
+    "psnr_h1_out": 38.672081247965494
+  },
+  "H2": {
+    "otsu": {
+      "piksel_duyarlilik": 0.48471824517004103,
+      "piksel_kesinlik": 0.6393900452315854,
+      "iz_akisi_kapsama": 0.7495938420295716,
+      "nesne_duyarlilik": 0.3770491803278688,
+      "nesne_duyarlilik_sinif": {
+        "1": 0.7142857142857143,
+        "2": 0.038461538461538464,
+        "3": 0.5714285714285714
+      },
+      "n_iz": 61,
+      "sure_s": 0.04510177771250407
+    },
+    "adaptive": {
+      "piksel_duyarlilik": 0.7013008381280587,
+      "piksel_kesinlik": 0.2257485916347453,
+      "iz_akisi_kapsama": 0.8431758880615234,
+      "nesne_duyarlilik": 0.7868852459016393,
+      "nesne_duyarlilik_sinif": {
+        "1": 1.0,
+        "2": 0.5,
+        "3": 1.0
+      },
+      "n_iz": 61,
+      "sure_s": 0.05413730144500732
+    },
+    "morf_genisletmesiz": {
+      "piksel_duyarlilik": 0.9999947597337945,
+      "piksel_kesinlik": 0.8964544344676161,
+      "iz_akisi_kapsama": 0.9982064266999563,
+      "nesne_duyarlilik": 1.0,
+      "nesne_duyarlilik_sinif": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "n_iz": 61,
+      "sure_s": 0.489929207166036
+    },
+    "morf": {
+      "piksel_duyarlilik": 1.0,
+      "piksel_kesinlik": 0.849659596329231,
+      "iz_akisi_kapsama": 0.9999183575312297,
+      "nesne_duyarlilik": 1.0,
+      "nesne_duyarlilik_sinif": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0
+      },
+      "n_iz": 61,
+      "sure_s": 0.48395675818125405
+    }
+  }
+}
