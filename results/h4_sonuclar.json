@@ -1,0 +1,94 @@
+{
+  "A": {
+    "telea": {
+      "iz_bolgesi_psnr_once": 16.18729502360026,
+      "iz_bolgesi_psnr_sonra": 44.386434173583986,
+      "ssim_once": 0.9576933185395742,
+      "ssim_sonra": 0.9679677507926406,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": null,
+      "kayip_parlak_yildiz_orani": 0.05613249160123337,
+      "sure_s": 0.2158612569173177,
+      "n_goruntu": 30
+    },
+    "ns": {
+      "iz_bolgesi_psnr_once": 16.18729502360026,
+      "iz_bolgesi_psnr_sonra": 43.93353665669759,
+      "ssim_once": 0.9576933185395742,
+      "ssim_sonra": 0.9679487706904715,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": null,
+      "kayip_parlak_yildiz_orani": 0.05613249160123337,
+      "sure_s": 0.1930965741475423,
+      "n_goruntu": 30
+    },
+    "ns_doku": {
+      "iz_bolgesi_psnr_once": 16.18729502360026,
+      "iz_bolgesi_psnr_sonra": 38.52886225382487,
+      "ssim_once": 0.9576933185395742,
+      "ssim_sonra": 0.9670531569222166,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": null,
+      "kayip_parlak_yildiz_orani": 0.05613249160123337,
+      "sure_s": 0.2090223789215088,
+      "n_goruntu": 30
+    },
+    "medyan": {
+      "iz_bolgesi_psnr_once": 16.18729502360026,
+      "iz_bolgesi_psnr_sonra": 38.790775553385416,
+      "ssim_once": 0.9576933185395742,
+      "ssim_sonra": 0.9671012054220287,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": null,
+      "kayip_parlak_yildiz_orani": 0.05613249160123337,
+      "sure_s": 0.028858749071757,
+      "n_goruntu": 30
+    }
+  },
+  "B": {
+    "telea": {
+      "iz_bolgesi_psnr_once": 16.09750564575195,
+      "iz_bolgesi_psnr_sonra": 42.63771530151367,
+      "ssim_once": 0.9572688902934782,
+      "ssim_sonra": 0.967973797229714,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": 0.875,
+      "kayip_parlak_yildiz_orani": 0.060262308986196,
+      "sure_s": 0.23649868965148926,
+      "n_goruntu": 25
+    },
+    "ns": {
+      "iz_bolgesi_psnr_once": 16.09750564575195,
+      "iz_bolgesi_psnr_sonra": 42.39431701660156,
+      "ssim_once": 0.9572688902934782,
+      "ssim_sonra": 0.9679565847270238,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": 0.875,
+      "kayip_parlak_yildiz_orani": 0.060262308986196,
+      "sure_s": 0.21402549743652344,
+      "n_goruntu": 25
+    },
+    "ns_doku": {
+      "iz_bolgesi_psnr_once": 16.09750564575195,
+      "iz_bolgesi_psnr_sonra": 37.95096603393554,
+      "ssim_once": 0.9572688902934782,
+      "ssim_sonra": 0.9669915554721726,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": 0.875,
+      "kayip_parlak_yildiz_orani": 0.060262308986196,
+      "sure_s": 0.2237100124359131,
+      "n_goruntu": 25
+    },
+    "medyan": {
+      "iz_bolgesi_psnr_once": 16.09750564575195,
+      "iz_bolgesi_psnr_sonra": 38.2849479675293,
+      "ssim_once": 0.9572688902934782,
+      "ssim_sonra": 0.967047751321855,
+      "kalan_iz_orani": 0.0,
+      "meteor_korunma": 0.875,
+      "kayip_parlak_yildiz_orani": 0.060262308986196,
+      "sure_s": 0.02505385398864746,
+      "n_goruntu": 25
+    }
+  }
+}

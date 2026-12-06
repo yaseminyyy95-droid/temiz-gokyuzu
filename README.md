@@ -10,9 +10,9 @@ MYAZ351/YZM209 Sayısal Görüntü İşleme dersi dönem projesi – Yasemin İl
 | Hedef | Durum |
 |---|---|
 | H1 Ön işleme (sıcak piksel, ışık kirliliği) | İlk sürüm tamamlandı, sentetik veride ölçüldü |
-| H2 İz tespiti ve maskeleme | İlk sürüm tamamlandı, sentetik veride ölçüldü; gerçek veride test sırada |
-| H3 Sınıflandırma | Başlanmadı |
-| H4 Seçmeli temizleme | Başlanmadı |
+| H2 İz tespiti ve maskeleme | İlk sürüm tamamlandı, sentetik veride ölçüldü; gerçek veride ilk deneme yapıldı |
+| H3 Sınıflandırma | İlk sürüm (kural tabanlı) sentetik veride ölçüldü; gerçek meteor verisinde test sırada |
+| H4 Seçmeli temizleme | Tek kare modu (inpainting) sentetik veride ölçüldü; çok kare modu sırada |
 | H5 Arayüzlü araç | Başlanmadı |
 
 ## Yapı
@@ -25,7 +25,13 @@ src/preprocess.py  H1: sıcak piksel tespiti (keskinlik ölçütü) + seçici me
 src/detect.py      H2: top-hat + çok açılı çizgi biçimli morfolojik açma + histerezis eşikleme
                    + inceltme tabanlı bileşen süzgeci + maske genişletme
 src/metrics.py     PSNR, duyarlılık, kesinlik, iz akısı kapsama
+src/classify.py    H3: iz özellikleri (uzunluk, incelme, periyodiklik, yan renk farkı), Hough ile
+                   kesişen izleri ayırma ve kural tabanlı uydu/uçak/meteor sınıflandırıcı
+src/clean.py       H4: seçmeli maske + tek kare onarım (Telea, NS, doku eklemeli NS, medyan)
 run_experiments.py 30 test görüntüsünde tüm deneyler -> results/
+run_h3.py          H3 deneyi: sınıflandırma, karışıklık matrisi -> results/h3_*
+run_h4.py          H4 deneyi: hepsini sil / meteoru koru senaryoları -> results/h4_*
+gercek_veri_testi.py  H2'nin gerçek veride ilk denemesi (StreaksYoloDataset görüntüleri)
 ```
 
 ## Çalıştırma
