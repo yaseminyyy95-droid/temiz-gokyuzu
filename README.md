@@ -32,6 +32,8 @@ run_experiments.py 30 test görüntüsünde tüm deneyler -> results/
 run_h3.py          H3 deneyi: sınıflandırma, karışıklık matrisi -> results/h3_*
 run_h4.py          H4 deneyi: hepsini sil / meteoru koru senaryoları -> results/h4_*
 gercek_veri_testi.py  H2'nin gerçek veride ilk denemesi (StreaksYoloDataset görüntüleri)
+ayar_kumesi_tarama.py H2 gerçek veri parametre taraması: ayar kümesinde (validation, 30 izli + 30 izsiz)
+                      24 ayar -> results/ayar_kumesi_tarama.json
 ```
 
 ## Çalıştırma

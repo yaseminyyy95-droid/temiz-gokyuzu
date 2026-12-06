@@ -1,0 +1,379 @@
+{
+ "tarama": [
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.0,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 26,
+   "izli": 30,
+   "yanlis_alarm": 4,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 391.93333333333334
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.0,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 27,
+   "izli": 30,
+   "yanlis_alarm": 19,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 837.8666666666667
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.0,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 26,
+   "izli": 30,
+   "yanlis_alarm": 1,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 374.1666666666667
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.0,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 27,
+   "izli": 30,
+   "yanlis_alarm": 12,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 719.0666666666667
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.5,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 26,
+   "izli": 30,
+   "yanlis_alarm": 1,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 304.1
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.5,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 27,
+   "izli": 30,
+   "yanlis_alarm": 14,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 500.4
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.5,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 26,
+   "izli": 30,
+   "yanlis_alarm": 1,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 276.3333333333333
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 6,
+    "k_low": 3.5,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 27,
+   "izli": 30,
+   "yanlis_alarm": 9,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 417.1
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.0,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 2,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 330.6666666666667
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.0,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 10,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 491.26666666666665
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.0,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 0,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 312.9
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.0,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 7,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 425.26666666666665
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.5,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 0,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 270.6
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.5,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 6,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 354.8
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.5,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 0,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 270.6
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 7,
+    "k_low": 3.5,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 5,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 298.6
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.0,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 24,
+   "izli": 30,
+   "yanlis_alarm": 1,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 323.76666666666665
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.0,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 5,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 458.6
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.0,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 24,
+   "izli": 30,
+   "yanlis_alarm": 0,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 306.0
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.0,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 4,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 407.8333333333333
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.5,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 24,
+   "izli": 30,
+   "yanlis_alarm": 0,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 264.4
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.5,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 60
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 3,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 323.26666666666665
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.5,
+    "length": 41,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 24,
+   "izli": 30,
+   "yanlis_alarm": 0,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 264.4
+  },
+  {
+   "P": {
+    "max_width": 18,
+    "k_high": 8,
+    "k_low": 3.5,
+    "length": 61,
+    "close_len": 0,
+    "min_len": 80
+   },
+   "bulunan": 25,
+   "izli": 30,
+   "yanlis_alarm": 3,
+   "izsiz": 30,
+   "izli_kutu_disi_ort": 298.6
+  }
+ ],
+ "secilen": {
+  "P": {
+   "max_width": 18,
+   "k_high": 7,
+   "k_low": 3.5,
+   "length": 41,
+   "close_len": 0,
+   "min_len": 60
+  },
+  "bulunan": 25,
+  "izli": 30,
+  "yanlis_alarm": 0,
+  "izsiz": 30,
+  "izli_kutu_disi_ort": 270.6
+ }
+}
