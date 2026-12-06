@@ -1,0 +1,45 @@
+{
+  "n_goruntu": 30,
+  "n_iz": 61,
+  "karisiklik_matrisi": {
+    "satir=gercek": [
+      "uydu",
+      "ucak",
+      "meteor"
+    ],
+    "sutun=tahmin": [
+      "uydu",
+      "ucak",
+      "meteor",
+      "bulunamadi"
+    ],
+    "degerler": [
+      [
+        14,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        26,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        19,
+        0
+      ]
+    ]
+  },
+  "dogruluk": 0.9672131147540983,
+  "sinif_f1": {
+    "uydu": 0.9655172413793104,
+    "ucak": 0.9811320754716981,
+    "meteor": 0.9500000000000001
+  },
+  "makro_f1": 0.9655497722836696,
+  "fazladan_parca": 11
+}
