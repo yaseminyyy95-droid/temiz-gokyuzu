@@ -1,0 +1,381 @@
+{
+ "ozet": {
+  "parametreler": {
+   "max_width": 18,
+   "k_high": 7,
+   "k_low": 3.5,
+   "length": 41,
+   "close_len": 0,
+   "min_len": 60
+  },
+  "izli": 40,
+  "bulunan": 33,
+  "duyarlilik": 0.825,
+  "izsiz": 40,
+  "yanlis_alarm": 0,
+  "yanlis_alarm_orani": 0.0,
+  "izli_kutu_disi_ort": 193.3
+ },
+ "goruntu": {
+  "624.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 5320,
+   "kutu_disi_px": 247
+  },
+  "626.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2969,
+   "kutu_disi_px": 255
+  },
+  "633.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1786,
+   "kutu_disi_px": 239
+  },
+  "639.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "648.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2293,
+   "kutu_disi_px": 163
+  },
+  "650.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "653.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 6517,
+   "kutu_disi_px": 183
+  },
+  "663.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1998,
+   "kutu_disi_px": 103
+  },
+  "669.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1804,
+   "kutu_disi_px": 54
+  },
+  "672.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1170,
+   "kutu_disi_px": 135
+  },
+  "673.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "69.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 3596,
+   "kutu_disi_px": 45
+  },
+  "701.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 3527,
+   "kutu_disi_px": 457
+  },
+  "704.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2095,
+   "kutu_disi_px": 217
+  },
+  "705.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2193,
+   "kutu_disi_px": 1545
+  },
+  "71.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 3608,
+   "kutu_disi_px": 124
+  },
+  "711.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2994,
+   "kutu_disi_px": 435
+  },
+  "736.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "739.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 3144,
+   "kutu_disi_px": 321
+  },
+  "76.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 5020,
+   "kutu_disi_px": 42
+  },
+  "765.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 582,
+   "kutu_disi_px": 23
+  },
+  "77.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 892,
+   "kutu_disi_px": 498
+  },
+  "772.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1421,
+   "kutu_disi_px": 215
+  },
+  "785.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 5407,
+   "kutu_disi_px": 278
+  },
+  "798.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1152,
+   "kutu_disi_px": 157
+  },
+  "802.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 3896,
+   "kutu_disi_px": 158
+  },
+  "807.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1594,
+   "kutu_disi_px": 146
+  },
+  "81.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "810.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "820.jpeg": {
+   "bulundu": false,
+   "kutu_ici_px": 0,
+   "kutu_disi_px": 0
+  },
+  "825.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1754,
+   "kutu_disi_px": 332
+  },
+  "827.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2103,
+   "kutu_disi_px": 218
+  },
+  "830.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1252,
+   "kutu_disi_px": 116
+  },
+  "836.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 1550,
+   "kutu_disi_px": 152
+  },
+  "837.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 6136,
+   "kutu_disi_px": 186
+  },
+  "86.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 6780,
+   "kutu_disi_px": 158
+  },
+  "865.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2688,
+   "kutu_disi_px": 318
+  },
+  "867.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 2789,
+   "kutu_disi_px": 84
+  },
+  "880.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 4868,
+   "kutu_disi_px": 119
+  },
+  "887.jpeg": {
+   "bulundu": true,
+   "kutu_ici_px": 4115,
+   "kutu_disi_px": 9
+  },
+  "izsiz/600.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/607.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/608.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/617.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/643.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/644.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/665.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/666.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/675.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/678.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/680.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/681.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/702.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/703.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/718.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/721.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/738.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/742.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/749.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/768.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/778.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/780.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/790.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/799.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/803.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/806.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/816.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/817.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/819.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/822.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/831.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/839.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/851.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/853.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/855.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/862.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/864.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/881.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/884.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  },
+  "izsiz/895.jpeg": {
+   "yanlis_alarm": false,
+   "maske_px": 0
+  }
+ }
+}
