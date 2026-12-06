@@ -51,7 +51,17 @@ görüntüsünde (100–129) ölçüldü. Çıktılar: `results/sonuclar.json`, 
 
 - **StreaksYoloDataset** – O. Parisot, *StreaksYoloDataset: labeled raw astronomical images for
   streaks detection*, Zenodo, DOI [10.5281/zenodo.14047944](https://doi.org/10.5281/zenodo.14047944),
-  lisans: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  lisans: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (Zenodo kayıt sayfası
+  CC BY 4.0 diyor, arşivdeki license.txt CC BY-SA 4.0; daha kısıtlayıcı olan esas alındı).
   `results/gercek_veri_test.png` bu veri setindeki görüntülerden (test kümesi 603, 717, 777, 818
   ve izsiz 7, 747) türetilmiştir. Ham görüntüler depoya eklenmemiştir; veri setini yukarıdaki
   DOI'den indirip `python gercek_veri_testi.py <klasor>` ile denemeyi yeniden üretebilirsiniz.
+
+  Bu veriden türetilen görseller (ör. results/gercek_veri_test.png) CC BY-SA 4.0 ile paylaşılır;
+  kaynak: StreaksYoloDataset, Zenodo, DOI 10.5281/zenodo.14047944.
+
+- **MILAN Sky Survey** – O. Parisot, *MILAN project: raw images of deep sky objects captured with a
+  Stellina observation station – [2022-10]*, Zenodo, DOI
+  [10.5281/zenodo.7304607](https://doi.org/10.5281/zenodo.7304607), lisans:
+  [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Ham kareler ve bu
+  verilerden üretilen işlenmiş görseller depoya konmaz; depoda yalnızca kod ve sayısal sonuçlar yer alır.
