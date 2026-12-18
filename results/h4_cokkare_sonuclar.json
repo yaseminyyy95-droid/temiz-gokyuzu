@@ -1,0 +1,1439 @@
+{
+ "veri": {
+  "dosyalar": [
+   "img-0001r.fits",
+   "img-0002r.fits",
+   "img-0003r.fits"
+  ],
+  "boyut": [
+   1536,
+   1040
+  ],
+  "olcek": [
+   915.25,
+   10730.0615234375
+  ],
+  "karelerdeki_gercek_iz_pikseli": [
+   0,
+   0,
+   0
+  ]
+ },
+ "hizalama": {
+  "2->1": {
+   "kayma_x": -1.48,
+   "kayma_y": -0.73,
+   "aci_derece": -0.0111
+  },
+  "3->1": {
+   "kayma_x": -3.0,
+   "kayma_y": -1.69,
+   "aci_derece": -0.0156
+  },
+  "1->2": {
+   "kayma_x": 1.48,
+   "kayma_y": 0.73,
+   "aci_derece": 0.0111
+  },
+  "3->2": {
+   "kayma_x": -1.44,
+   "kayma_y": -0.82,
+   "aci_derece": -0.0082
+  },
+  "1->3": {
+   "kayma_x": 3.0,
+   "kayma_y": 1.69,
+   "aci_derece": 0.0156
+  },
+  "2->3": {
+   "kayma_x": 1.44,
+   "kayma_y": 0.82,
+   "aci_derece": 0.0082
+  }
+ },
+ "h2_parametreleri": {
+  "max_width": 18,
+  "k_high": 7,
+  "k_low": 3.5,
+  "length": 41,
+  "close_len": 0,
+  "min_len": 60
+ },
+ "sonuclar": {
+  "tek_kare": {
+   "tum": {
+    "n": 60,
+    "iz_bolgesi_psnr_once": 17.21198737050747,
+    "iz_bolgesi_psnr_sonra": 29.30081806833538,
+    "yildiz_aki_orani": 0.023517629152623492,
+    "kalan_iz_orani": 0.0,
+    "ortalama_tespit_orani": 0.9999789074035015
+   },
+   "uydu": {
+    "n": 30,
+    "iz_bolgesi_psnr_once": 19.139248206827713,
+    "iz_bolgesi_psnr_sonra": 29.360266406338937,
+    "yildiz_aki_orani": 0.026081085620987907,
+    "kalan_iz_orani": 0.0,
+    "ortalama_tespit_orani": 1.0
+   },
+   "ucak": {
+    "n": 30,
+    "iz_bolgesi_psnr_once": 15.284726534187223,
+    "iz_bolgesi_psnr_sonra": 29.241369730331826,
+    "yildiz_aki_orani": 0.02095417268425907,
+    "kalan_iz_orani": 0.0,
+    "ortalama_tespit_orani": 0.9999578148070027
+   }
+  },
+  "cok_kare": {
+   "tum": {
+    "n": 60,
+    "iz_bolgesi_psnr_once": 17.21198737050747,
+    "iz_bolgesi_psnr_sonra": 31.488156055001568,
+    "yildiz_aki_orani": 0.4599157799643066,
+    "kalan_iz_orani": 0.0,
+    "ortalama_tespit_orani": 0.9999789074035015
+   },
+   "uydu": {
+    "n": 30,
+    "iz_bolgesi_psnr_once": 19.139248206827713,
+    "iz_bolgesi_psnr_sonra": 31.468275358180676,
+    "yildiz_aki_orani": 0.4314003404617245,
+    "kalan_iz_orani": 0.0,
+    "ortalama_tespit_orani": 1.0
+   },
+   "ucak": {
+    "n": 30,
+    "iz_bolgesi_psnr_once": 15.284726534187223,
+    "iz_bolgesi_psnr_sonra": 31.508036751822463,
+    "yildiz_aki_orani": 0.48843121946688856,
+    "kalan_iz_orani": 0.0,
+    "ortalama_tespit_orani": 0.9999578148070027
+   }
+  }
+ },
+ "durumlar": [
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 0,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.830693271801755,
+   "psnr_sonra": 29.87467245820065,
+   "yildiz_aki_orani": 0.016510869190175918,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 0,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.830693271801755,
+   "psnr_sonra": 30.160025320963495,
+   "yildiz_aki_orani": 0.2502959045779257,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 1,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.364676323825936,
+   "psnr_sonra": 32.58454797437433,
+   "yildiz_aki_orani": 0.009829949038292854,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 1,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.364676323825936,
+   "psnr_sonra": 32.942485932061835,
+   "yildiz_aki_orani": 0.06828680186298051,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 2,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.719689272233605,
+   "psnr_sonra": 31.413643417779312,
+   "yildiz_aki_orani": 0.016937475867108975,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 2,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.719689272233605,
+   "psnr_sonra": 32.43746007117145,
+   "yildiz_aki_orani": 0.06923697873035843,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 3,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 25.74942242795895,
+   "psnr_sonra": 22.791325746390537,
+   "yildiz_aki_orani": 0.11700300226978362,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 3,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 25.74942242795895,
+   "psnr_sonra": 30.3740814366018,
+   "yildiz_aki_orani": 0.933549514709577,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 4,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.6927981293303,
+   "psnr_sonra": 31.762931149901487,
+   "yildiz_aki_orani": 0.002640821649364147,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 4,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.6927981293303,
+   "psnr_sonra": 32.485478849330114,
+   "yildiz_aki_orani": 0.08216241330800379,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 5,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 26.88758634004808,
+   "psnr_sonra": 28.773960565496303,
+   "yildiz_aki_orani": 0.027018109984884818,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 5,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 26.88758634004808,
+   "psnr_sonra": 30.308992184782014,
+   "yildiz_aki_orani": 0.7750815510741992,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 6,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.554091409310379,
+   "psnr_sonra": 23.678389875660958,
+   "yildiz_aki_orani": 0.008550719903855432,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 6,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.554091409310379,
+   "psnr_sonra": 29.84518366699261,
+   "yildiz_aki_orani": 0.8694194651221718,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 7,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.503456460218324,
+   "psnr_sonra": 30.532707911107593,
+   "yildiz_aki_orani": 0.05969301280475399,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 7,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.503456460218324,
+   "psnr_sonra": 32.21272365186606,
+   "yildiz_aki_orani": 0.711815734037503,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 8,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.428525780630682,
+   "psnr_sonra": 31.169477075009333,
+   "yildiz_aki_orani": 0.004770382834469476,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 8,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.428525780630682,
+   "psnr_sonra": 31.623135788681065,
+   "yildiz_aki_orani": 0.06131063241913493,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 9,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.556583209272027,
+   "psnr_sonra": 27.913053397552847,
+   "yildiz_aki_orani": 0.01708083997740671,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "uydu",
+   "tohum": 9,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.556583209272027,
+   "psnr_sonra": 30.389498075901397,
+   "yildiz_aki_orani": 0.7462181915306916,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 0,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.226995215905681,
+   "psnr_sonra": 29.761330299647643,
+   "yildiz_aki_orani": 0.01179813962731225,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 0,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.226995215905681,
+   "psnr_sonra": 30.35198603977982,
+   "yildiz_aki_orani": 0.5028941507314008,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 1,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.357678010717361,
+   "psnr_sonra": 25.881642247166052,
+   "yildiz_aki_orani": 0.00710759798920616,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 1,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.357678010717361,
+   "psnr_sonra": 28.432327756206416,
+   "yildiz_aki_orani": 0.6335014105586186,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 2,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 11.970083230812062,
+   "psnr_sonra": 31.14492972487032,
+   "yildiz_aki_orani": 0.054170054054956375,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 2,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 11.970083230812062,
+   "psnr_sonra": 32.650772815404544,
+   "yildiz_aki_orani": 0.7211390673958727,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 3,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.972293832217348,
+   "psnr_sonra": 32.30328840839586,
+   "yildiz_aki_orani": -0.002346621451252989,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 3,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.972293832217348,
+   "psnr_sonra": 32.81441887572653,
+   "yildiz_aki_orani": 0.3083977658116111,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 4,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.733800392911201,
+   "psnr_sonra": 31.22830813422848,
+   "yildiz_aki_orani": -0.010987028666362092,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 4,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.733800392911201,
+   "psnr_sonra": 31.688530236946406,
+   "yildiz_aki_orani": 0.2796477859357352,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 5,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.4706835279166,
+   "psnr_sonra": 29.735728819493712,
+   "yildiz_aki_orani": 0.029944664654439585,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 5,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.4706835279166,
+   "psnr_sonra": 30.098736169875643,
+   "yildiz_aki_orani": 0.10186622741157159,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 6,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.292540905795725,
+   "psnr_sonra": 31.251615508722416,
+   "yildiz_aki_orani": 0.021441919735593923,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 6,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.292540905795725,
+   "psnr_sonra": 32.87739925612837,
+   "yildiz_aki_orani": 0.6840923377787907,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 7,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.12761458611792,
+   "psnr_sonra": 31.019744680856057,
+   "yildiz_aki_orani": 0.012703700875004867,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 7,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.12761458611792,
+   "psnr_sonra": 32.03397929503445,
+   "yildiz_aki_orani": 0.6581478737259624,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 8,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.64797607945514,
+   "psnr_sonra": 30.148791413498458,
+   "yildiz_aki_orani": -0.007120109966693122,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 8,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.64797607945514,
+   "psnr_sonra": 30.443154375494593,
+   "yildiz_aki_orani": 0.02478242843243771,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 9,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.473390469070655,
+   "psnr_sonra": 26.21180186326887,
+   "yildiz_aki_orani": -0.0002846582404384545,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 1,
+   "tur": "ucak",
+   "tohum": 9,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.473390469070655,
+   "psnr_sonra": 30.07122303583982,
+   "yildiz_aki_orani": 0.37017522452670215,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 0,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 18.638689094001894,
+   "psnr_sonra": 22.64792512123716,
+   "yildiz_aki_orani": 0.01414864179615741,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 0,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 18.638689094001894,
+   "psnr_sonra": 32.10389594632511,
+   "yildiz_aki_orani": 0.9267305845388119,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 1,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 26.243333771463252,
+   "psnr_sonra": 29.097901049024006,
+   "yildiz_aki_orani": -0.003466507296310971,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 1,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 26.243333771463252,
+   "psnr_sonra": 31.80674465632046,
+   "yildiz_aki_orani": 0.6888825860154307,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 2,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 20.961191685010515,
+   "psnr_sonra": 26.52379965714427,
+   "yildiz_aki_orani": 0.23821808933657565,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 2,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 20.961191685010515,
+   "psnr_sonra": 28.180484091727852,
+   "yildiz_aki_orani": 0.2880141870719241,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 3,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.325388692015498,
+   "psnr_sonra": 29.634718540164098,
+   "yildiz_aki_orani": 0.11419156478370412,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 3,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.325388692015498,
+   "psnr_sonra": 30.50865519009659,
+   "yildiz_aki_orani": 0.5049454347593573,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 4,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.52712958532959,
+   "psnr_sonra": 32.24169106990469,
+   "yildiz_aki_orani": -0.01686974618800893,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 4,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.52712958532959,
+   "psnr_sonra": 33.32492206556127,
+   "yildiz_aki_orani": 0.6066485847526256,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 5,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.667546753497891,
+   "psnr_sonra": 30.049113470773747,
+   "yildiz_aki_orani": 0.030469058809537524,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 5,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.667546753497891,
+   "psnr_sonra": 31.598092894469588,
+   "yildiz_aki_orani": 0.15280928622377202,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 6,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.981592928994822,
+   "psnr_sonra": 32.16329129804895,
+   "yildiz_aki_orani": 0.030098496834873135,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 6,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.981592928994822,
+   "psnr_sonra": 33.46212490312726,
+   "yildiz_aki_orani": 0.21804909302301012,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 7,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.847707442559994,
+   "psnr_sonra": 29.680215479312608,
+   "yildiz_aki_orani": 0.014682147550144997,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 7,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.847707442559994,
+   "psnr_sonra": 30.35769040304354,
+   "yildiz_aki_orani": 0.6310171311959616,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 8,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.572011558511246,
+   "psnr_sonra": 30.18679607473298,
+   "yildiz_aki_orani": -0.005542596479958237,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 8,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.572011558511246,
+   "psnr_sonra": 30.62467621200765,
+   "yildiz_aki_orani": 0.2125514031522408,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 9,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.727482496218315,
+   "psnr_sonra": 31.753951758323772,
+   "yildiz_aki_orani": -0.025864404926666636,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "uydu",
+   "tohum": 9,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.727482496218315,
+   "psnr_sonra": 32.80613644971524,
+   "yildiz_aki_orani": 0.2318494623507579,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 0,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.94772849000168,
+   "psnr_sonra": 27.056743119840917,
+   "yildiz_aki_orani": 0.007041171446330614,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 0,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.94772849000168,
+   "psnr_sonra": 29.01945526070068,
+   "yildiz_aki_orani": 0.6543025957931979,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 1,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.634071220125477,
+   "psnr_sonra": 28.231837602781734,
+   "yildiz_aki_orani": -0.0031495531475085195,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 1,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.634071220125477,
+   "psnr_sonra": 33.144389052042484,
+   "yildiz_aki_orani": 0.1684796617801289,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 2,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.31846350099249,
+   "psnr_sonra": 28.639012454961332,
+   "yildiz_aki_orani": 0.011935377838346226,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 2,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.31846350099249,
+   "psnr_sonra": 33.26265681346536,
+   "yildiz_aki_orani": 0.24667215737869685,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 3,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.636785547958976,
+   "psnr_sonra": 30.15763004380446,
+   "yildiz_aki_orani": 0.016085663506457026,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 3,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.636785547958976,
+   "psnr_sonra": 32.28643288485172,
+   "yildiz_aki_orani": 0.6771118897382358,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 4,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 18.55384664549583,
+   "psnr_sonra": 25.410864957941442,
+   "yildiz_aki_orani": 0.012523665887016214,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 4,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 18.55384664549583,
+   "psnr_sonra": 33.09794989783934,
+   "yildiz_aki_orani": 0.9212021580476851,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 5,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.013717021817476,
+   "psnr_sonra": 31.197831280814174,
+   "yildiz_aki_orani": 0.04105537929991096,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 5,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.013717021817476,
+   "psnr_sonra": 32.13118357139338,
+   "yildiz_aki_orani": 0.17224410814952276,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 6,
+   "yontem": "tek_kare",
+   "tespit_orani": 0.9987344442100823,
+   "psnr_once": 19.17803247927125,
+   "psnr_sonra": 21.05945212626358,
+   "yildiz_aki_orani": 0.015727239815100682,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 6,
+   "yontem": "cok_kare",
+   "tespit_orani": 0.9987344442100823,
+   "psnr_once": 19.17803247927125,
+   "psnr_sonra": 30.382659509892,
+   "yildiz_aki_orani": 0.8768791240550458,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 7,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.82650983908078,
+   "psnr_sonra": 31.092178804349384,
+   "yildiz_aki_orani": 0.07262029786227917,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 7,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.82650983908078,
+   "psnr_sonra": 32.41388299626494,
+   "yildiz_aki_orani": 0.517236585278079,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 8,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.940816171112782,
+   "psnr_sonra": 30.564981463609826,
+   "yildiz_aki_orani": -0.016714078512600865,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 8,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.940816171112782,
+   "psnr_sonra": 30.991891687705277,
+   "yildiz_aki_orani": 0.1500615186010971,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 9,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.569721652973143,
+   "psnr_sonra": 29.559636766534204,
+   "yildiz_aki_orani": -0.006933383227574866,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 2,
+   "tur": "ucak",
+   "tohum": 9,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.569721652973143,
+   "psnr_sonra": 29.9602140503183,
+   "yildiz_aki_orani": 0.4208747902571521,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 0,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.328315892113277,
+   "psnr_sonra": 27.3243024398754,
+   "yildiz_aki_orani": -0.00404264779549199,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 0,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.328315892113277,
+   "psnr_sonra": 31.27970839213358,
+   "yildiz_aki_orani": 0.7208123515842213,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 1,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 19.70116840673542,
+   "psnr_sonra": 31.247200379931815,
+   "yildiz_aki_orani": 0.004104458161798546,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 1,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 19.70116840673542,
+   "psnr_sonra": 32.91384831994206,
+   "yildiz_aki_orani": 0.6050206218147806,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 2,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.898283257896093,
+   "psnr_sonra": 30.71000639282046,
+   "yildiz_aki_orani": 0.006249208321141865,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 2,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 16.898283257896093,
+   "psnr_sonra": 31.521862818355046,
+   "yildiz_aki_orani": 0.0783305754055775,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 3,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.611474579622616,
+   "psnr_sonra": 31.075087576505847,
+   "yildiz_aki_orani": 0.013130507022361671,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 3,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.611474579622616,
+   "psnr_sonra": 32.054850316203925,
+   "yildiz_aki_orani": 0.05372551289171673,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 4,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 18.29463305802961,
+   "psnr_sonra": 30.96392013272219,
+   "yildiz_aki_orani": -0.01224168664297977,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 4,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 18.29463305802961,
+   "psnr_sonra": 31.27045451354882,
+   "yildiz_aki_orani": 0.07257911750907757,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 5,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 28.167752221477798,
+   "psnr_sonra": 21.928155586871615,
+   "yildiz_aki_orani": 0.008834293898503098,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 5,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 28.167752221477798,
+   "psnr_sonra": 31.839390621980506,
+   "yildiz_aki_orani": 0.9027972268033717,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 6,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.6110683533903,
+   "psnr_sonra": 30.65705403274102,
+   "yildiz_aki_orani": 0.018362333708470478,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 6,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.6110683533903,
+   "psnr_sonra": 30.83926359147389,
+   "yildiz_aki_orani": 0.08320990436563719,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 7,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.642620459771578,
+   "psnr_sonra": 30.613097155534863,
+   "yildiz_aki_orani": 0.023409956154430873,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 7,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.642620459771578,
+   "psnr_sonra": 32.48500485372888,
+   "yildiz_aki_orani": 0.47304304836940536,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 8,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 22.123628873727192,
+   "psnr_sonra": 30.99810116792384,
+   "yildiz_aki_orani": 0.06040660010956239,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 8,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 22.123628873727192,
+   "psnr_sonra": 31.492679254646212,
+   "yildiz_aki_orani": 0.5620244498087212,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 9,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.018904469834577,
+   "psnr_sonra": 30.816954235101317,
+   "yildiz_aki_orani": -0.0058803820483040335,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "uydu",
+   "tohum": 9,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 21.018904469834577,
+   "psnr_sonra": 30.798710272660802,
+   "yildiz_aki_orani": 0.361592464842788,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 0,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.666977885323426,
+   "psnr_sonra": 31.168104670008503,
+   "yildiz_aki_orani": 0.013564448287489827,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 0,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.666977885323426,
+   "psnr_sonra": 32.348776444178526,
+   "yildiz_aki_orani": 0.09302512878299511,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 1,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.778181882347942,
+   "psnr_sonra": 30.31241196616737,
+   "yildiz_aki_orani": 0.006790406609497953,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 1,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 14.778181882347942,
+   "psnr_sonra": 31.258559223680354,
+   "yildiz_aki_orani": 0.5052849222637436,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 2,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.523724226867007,
+   "psnr_sonra": 32.85818048447625,
+   "yildiz_aki_orani": 0.044706287426594916,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 2,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.523724226867007,
+   "psnr_sonra": 34.09592339095078,
+   "yildiz_aki_orani": 0.7466272966241246,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 3,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.902871294298336,
+   "psnr_sonra": 29.14559533426615,
+   "yildiz_aki_orani": -0.009396696918728287,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 3,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.902871294298336,
+   "psnr_sonra": 30.041224599921534,
+   "yildiz_aki_orani": 0.5533680746706623,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 4,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.139796897692488,
+   "psnr_sonra": 28.193066296983442,
+   "yildiz_aki_orani": 0.0076765966770858925,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 4,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.139796897692488,
+   "psnr_sonra": 30.50905423065304,
+   "yildiz_aki_orani": 0.668297635579555,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 5,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.392098335126555,
+   "psnr_sonra": 33.044359757126195,
+   "yildiz_aki_orani": 0.014824813572996653,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 5,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 15.392098335126555,
+   "psnr_sonra": 33.78796765734176,
+   "yildiz_aki_orani": 0.48073063694686075,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 6,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.509571543347334,
+   "psnr_sonra": 23.984553840428617,
+   "yildiz_aki_orani": 0.004590300200077692,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 6,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 17.509571543347334,
+   "psnr_sonra": 29.931301560099335,
+   "yildiz_aki_orani": 0.8559689566303408,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 7,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.472293007033715,
+   "psnr_sonra": 31.869325826549733,
+   "yildiz_aki_orani": 0.2712449470256453,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 7,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.472293007033715,
+   "psnr_sonra": 33.468932862548826,
+   "yildiz_aki_orani": 0.6779551938237092,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 8,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.798009617696184,
+   "psnr_sonra": 24.700837646676437,
+   "yildiz_aki_orani": 0.00198958558259871,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 8,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 13.798009617696184,
+   "psnr_sonra": 31.26792688451919,
+   "yildiz_aki_orani": 0.874991369268359,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 9,
+   "yontem": "tek_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.465522516134165,
+   "psnr_sonra": 30.30730636622311,
+   "yildiz_aki_orani": 0.006015052684990414,
+   "kalan_iz": false
+  },
+  {
+   "hedef": 3,
+   "tur": "ucak",
+   "tohum": 9,
+   "yontem": "cok_kare",
+   "tespit_orani": 1.0,
+   "psnr_once": 12.465522516134165,
+   "psnr_sonra": 30.378192119870505,
+   "yildiz_aki_orani": 0.10697850802876199,
+   "kalan_iz": false
+  }
+ ],
+ "sure_sn": 475
+}
