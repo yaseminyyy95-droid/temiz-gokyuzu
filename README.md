@@ -10,10 +10,10 @@ MYAZ351/YZM209 Sayısal Görüntü İşleme dersi dönem projesi – Yasemin İl
 | Hedef | Durum |
 |---|---|
 | H1 Ön işleme (sıcak piksel, ışık kirliliği) | İlk sürüm tamamlandı, sentetik veride ölçüldü |
-| H2 İz tespiti ve maskeleme | İlk sürüm tamamlandı, sentetik veride ölçüldü; gerçek veride ilk deneme yapıldı |
-| H3 Sınıflandırma | İlk sürüm (kural tabanlı) sentetik veride ölçüldü; gerçek meteor verisinde test sırada |
-| H4 Seçmeli temizleme | Tek kare modu (inpainting) sentetik veride ölçüldü; çok kare modu sırada |
-| H5 Arayüzlü araç | Başlanmadı |
+| H2 İz tespiti ve maskeleme | Gerçek veride bağımsız değerlendirme %82,5 bulma, 0 yanlış alarm; kaçırılan izlerin SNR analizi yapıldı |
+| H3 Sınıflandırma | Sentetikte kural tabanlı makro F1 %96,6; gerçek meteor verisinde kural 0,500 / RF 0,791 / CNN 0,802 (rastgele bölme, gruplu bölme sırada) |
+| H4 Seçmeli temizleme | Tek kare (sentetik) ve çok kare (gerçek MILAN kareleri) modları ölçüldü |
+| H5 Arayüzlü araç | Gradio arayüzünün ilk sürümü (python app.py) |
 
 ## Yapı
 
@@ -34,6 +34,13 @@ run_h4.py          H4 deneyi: hepsini sil / meteoru koru senaryoları -> results
 gercek_veri_testi.py  H2'nin gerçek veride ilk denemesi (StreaksYoloDataset görüntüleri)
 ayar_kumesi_tarama.py H2 gerçek veri parametre taraması: ayar kümesinde (validation, 30 izli + 30 izsiz)
                       24 ayar -> results/ayar_kumesi_tarama.json
+soluk_iz_analizi.py   H2: ayar kümesinde kaçırılan soluk izlerin sinyal/gürültü (SNR) analizi
+                      -> results/soluk_iz_analizi.json
+meteor_deney.py       H3 gerçek veri: meteor var/yok için kural tabanlı, Random Forest ve CNN
+                      karşılaştırması (meteor veri seti, CroppedImages) -> results/meteor_deney.json
+run_h4_cokkare.py     H4 çok kare modu: gerçek MILAN karelerinde tek kare / çok kare onarım
+                      karşılaştırması (yalnızca sayısal sonuç) -> results/h4_cokkare_sonuclar.json
+app.py                H5: Gradio arayüzü (yükle, tespit et, sınıflandır, seçmeli temizle, indir)
 ```
 
 ## Çalıştırma
@@ -46,6 +53,16 @@ python run_experiments.py
 Parametreler 1–20 numaralı sentetik görüntülerde ayarlandı; sonuçlar ayrı tohumlu 30 test
 görüntüsünde (100–129) ölçüldü. Çıktılar: `results/sonuclar.json`, `results/ornek_*.png`,
 `results/sicak_piksel_*.png`.
+
+## Arayüzü çalıştırma
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Tarayıcıda http://127.0.0.1:7860 açılır. Bir fotoğraf yükleyin (ya da örnek sentetik görüntü
+oluşturun), silinecek iz türlerini seçin ve **İşle**'ye basın; temizlenmiş görüntü PNG olarak indirilebilir.
 
 ## Veri kaynakları ve lisanslar
 
