@@ -5,7 +5,7 @@ kirliliğinin tespiti, sınıflandırılması ve seçmeli olarak temizlenmesi.
 
 MYAZ351/YZM209 Sayısal Görüntü İşleme dersi dönem projesi – Yasemin İlhan (251478044)
 
-## Durum (2. rapor, 6 Aralık 2026)
+## Durum (2. ara rapor, 20 Aralık 2026)
 
 | Hedef | Durum |
 |---|---|
@@ -82,3 +82,9 @@ oluşturun), silinecek iz türlerini seçin ve **İşle**'ye basın; temizlenmi�
   [10.5281/zenodo.7304607](https://doi.org/10.5281/zenodo.7304607), lisans:
   [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Ham kareler ve bu
   verilerden üretilen işlenmiş görseller depoya konmaz; depoda yalnızca kod ve sayısal sonuçlar yer alır.
+
+- **Meteor veri seti** – V. Y. Shirasuna, A. L. S. Gradvohl, *Image dataset for the creation of an
+  automatic system for meteor fall detection*, Zenodo, DOI
+  [10.5281/zenodo.7830132](https://doi.org/10.5281/zenodo.7830132), lisans:
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Projede yalnızca `CroppedImages`
+  klasörü kullanılıyor (`meteor_deney.py`); ham görüntüler depoya eklenmemiştir.
