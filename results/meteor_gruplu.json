@@ -1,0 +1,108 @@
+{
+ "seed": 42,
+ "gece_sayisi": 1679,
+ "rastgele_bolme_sizinti_orani": 0.8535714285714285,
+ "gruplu": {
+  "egitim": 5599,
+  "test": 1401,
+  "test_gece": 353,
+  "test_meteorlu": 791,
+  "test_meteorsuz": 610,
+  "onbellekli_egitim": 2713,
+  "onbellekli_test": 687
+ },
+ "kural": {
+  "dogruluk": 0.5138282387190685,
+  "kesinlik": 0.5780590717299579,
+  "duyarlilik": 0.6715686274509803,
+  "f1_meteor": 0.6213151927437641,
+  "makro_f1": 0.471226702062939,
+  "karisiklik": {
+   "TP": 274,
+   "FN": 134,
+   "FP": 200,
+   "TN": 79
+  },
+  "n": 687
+ },
+ "rf": {
+  "dogruluk": 0.7758369723435226,
+  "kesinlik": 0.7981220657276995,
+  "duyarlilik": 0.8333333333333334,
+  "f1_meteor": 0.815347721822542,
+  "makro_f1": 0.7650812683186784,
+  "karisiklik": {
+   "TP": 340,
+   "FN": 68,
+   "FP": 86,
+   "TN": 193
+  },
+  "n": 687,
+  "onemli_ozellikler": [
+   [
+    "ort_parlaklik",
+    0.1835
+   ],
+   [
+    "gurultu",
+    0.0868
+   ],
+   [
+    "maske_orani",
+    0.0534
+   ],
+   [
+    "yesillik_max",
+    0.052
+   ],
+   [
+    "parlaklik_min",
+    0.0482
+   ],
+   [
+    "uzunluk_max",
+    0.0444
+   ],
+   [
+    "yesillik_min",
+    0.0443
+   ],
+   [
+    "yan_renk_farki_max",
+    0.0437
+   ]
+  ]
+ },
+ "cnn": {
+  "dogruluk": 0.8058529621698787,
+  "kesinlik": 0.8168498168498168,
+  "duyarlilik": 0.8457648546144121,
+  "f1_meteor": 0.831055900621118,
+  "makro_f1": 0.8014339905790153,
+  "karisiklik": {
+   "TP": 669,
+   "FN": 122,
+   "FP": 150,
+   "TN": 460
+  },
+  "n": 1401,
+  "dogrulama_gecmisi": [
+   0.5538,
+   0.7552,
+   0.6823,
+   0.7639,
+   0.7257,
+   0.7865,
+   0.6875,
+   0.7639,
+   0.7535,
+   0.4965,
+   0.7778,
+   0.7899
+  ],
+  "en_iyi_dogrulama": 0.7899305555555556,
+  "parametre_sayisi": 60641,
+  "girdi": "128x128 gri",
+  "sure_sn": 290
+ }
+}
